@@ -1,13 +1,16 @@
-const { port } = require('./config/env');
-const express = require ('express');
+const express = require("express");
 const app = express();
+const { port } = require('./config/env');
 
-// Inicializacion del servidor y primera ruta
+const userRoutes = require('./routes/v1/users.routes');
+
+app.use(express.json());
+
 app.get("/", (req, res) => {
-  res.send("Hola mi server en Express");
+    res.send("Hola mi server en Express");
 });
+app.use('/api/v1/users', userRoutes);
 
-// Inicio del servidor
 app.listen(port, () => {
-  console.log(`Servidor corriendo en http://localhost:${port}`);
+    console.log(`Servidor corriendo en http://localhost:${port}`);
 });

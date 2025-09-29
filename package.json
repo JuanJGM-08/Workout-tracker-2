@@ -3,14 +3,22 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-"scripts": {
-   "start": "node src/app.js",
-   "dev": "nodemon src/app.js"
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanJGM-08/Workout-tracker-2.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JuanJGM-08/Workout-tracker-2/issues"
+  },
+  "homepage": "https://github.com/JuanJGM-08/Workout-tracker-2#readme",
   "devDependencies": {
     "nodemon": "^3.1.10"
   },
